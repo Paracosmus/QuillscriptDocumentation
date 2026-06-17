@@ -6,18 +6,8 @@ order: 6
 
 ![](../../static/img/changelog/2.6.png)
 
-**Release Date**: 202Y-MM-DD
-**Engine Version**: 5.X
-
----
-
-!!!
-This version is a **work in progress**. It is not yet available for public use.
-
-When a new feature is completed, it will be added to the list. Please note that this is not a complete list of all changes and improvements yet.
-
-New features and improvements are being added regularly, so stay tuned for the final release!
-!!!
+**Release Date**: 2026-06-17
+**Engine Version**: 5.8
 
 ---
 
