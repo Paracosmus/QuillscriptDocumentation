@@ -99,7 +99,7 @@
 
 ## Changelog
 
-- [v2.6](https://quillscript.ink/changelog/v2.6/index.md): Release Date: 202Y-MM-DD Engine Version: 5.X
+- [v2.6](https://quillscript.ink/changelog/v2.6/index.md): Release Date: 2026-06-17 Engine Version: 5.8
 - [v2.5](https://quillscript.ink/changelog/v2.5/index.md): Release Date: 2025-10-08 Engine Version: 5.6, 5.7
 
 ### v2.4
