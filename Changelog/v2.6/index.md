@@ -7,7 +7,7 @@ order: 6
 ![](../../static/img/changelog/2.6.png)
 
 **Release Date**: 2026-06-17
-**Engine Version**: 5.8
+**Engine Version**: 5.8 and 5.9
 
 ---
 
